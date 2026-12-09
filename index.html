@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fraction Drills</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Fraction Drills</h1>
+  <p class="sub">One step at a time. Get 5 in a row to master a level!</p>
+</header>
+
+<nav id="levels" aria-label="Levels"></nav>
+
+<main>
+  <details id="concept" class="card">
+    <summary id="conceptTitle">How this level works</summary>
+    <div id="conceptBody"></div>
+  </details>
+
+  <section id="problem" class="card">
+    <div id="prompt" class="prompt"></div>
+    <div id="pics" class="pics"></div>
+  </section>
+
+  <section id="steps" class="card"></section>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <div class="buttons">
+    <button id="btnCheck" class="btn primary">Check</button>
+    <button id="btnHint" class="btn">💡 Hint</button>
+    <button id="btnShow" class="btn">Show solution</button>
+    <button id="btnNew" class="btn">New problem ➜</button>
+  </div>
+
+  <section id="solution" class="card" hidden></section>
+
+  <section class="card progress">
+    <div id="progressText"></div>
+    <div id="dots" class="dots"></div>
+  </section>
+
+  <details id="grownup" class="card small">
+    <summary>For grown-ups</summary>
+    <div id="grownupBody"></div>
+  </details>
+</main>
+
+<div id="celebrate" class="overlay" hidden>
+  <div class="modal">
+    <div class="big">🎉</div>
+    <h2 id="celebrateTitle">Level mastered!</h2>
+    <p>5 in a row, all on your own. That is real!</p>
+    <div class="buttons center">
+      <button id="btnNext" class="btn primary">Next level ➜</button>
+      <button id="btnStay" class="btn">Keep practicing</button>
+    </div>
+  </div>
+</div>
+<canvas id="confetti"></canvas>
+
+<script src="gen.js"></script>
+<script src="check.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
